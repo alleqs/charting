@@ -1,0 +1,4 @@
+# configuracoes locais do Claude Code (permissoes e caminhos desta maquina)
+.claude/settings.local.json
+bin/
+obj/
